@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Форма регистрации</title>
+    <style>
+        fieldset {
+    max-width: 350px;       
+    box-sizing: border-box; 
+    }
+
+    </style>
+</head>
+<body>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Форма регистрации</legend>
+            <label for="fio">ФИО</label>
+            <input type="text" id="fio" name="fio"><br><br>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email"><br><br>
+            <label for="phone">Номер телефона</label>
+            <input type="tel" id="phone" name="phone"><br><br>
+            <label for="birthdate">Дата рождения</label>
+            <input type="date" id="birthdate" name="birthdate">
+        </fieldset>
+
+        <fieldset>
+            <legend>Параметры доставки</legend>
+            <label for="address">Адрес</label>
+            <textarea id="address" name="address" rows="4" cols="25"></textarea><br><br>
+            <label for="zipcode">Почтовый индекс</label>
+            <input type="text" id="zipcode" name="zipcode">
+        </fieldset>
+
+        <fieldset>
+            <legend>Предпочитаемый способ получения уведомлений</legend>
+            <input type="radio" id="by-email" name="notification" value="email">
+            <label for="by-email">По Email</label><br>
+            <input type="radio" id="by-phone" name="notification" value="phone">
+            <label for="by-phone">По телефону</label><br>
+            <input type="radio" id="no-notify" name="notification" value="none">
+            <label for="no-notify">Не уведомлять меня</label><br><br>
+            <input type="submit" value="Отправить данные">
+        </fieldset>
+    </form>
+</body>
+</html>
